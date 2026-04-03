@@ -1,0 +1,5 @@
+.venv/
+yolov8m.pt
+traffic.db
+latest_stats.json
+latest_stats.json.tmp
